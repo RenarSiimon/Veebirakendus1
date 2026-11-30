@@ -1,5 +1,6 @@
 <script setup>
-
+</script>
+ 
 <template>
     <div class="tabs is-centered">
         <ul>
@@ -13,7 +14,8 @@
         </ul>
     </div>
 </template>
-
+ 
 <style scoped>
-
+ 
 </style>
+ 
