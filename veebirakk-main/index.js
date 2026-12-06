@@ -9,6 +9,7 @@ import Modals from './pages/Modals.vue';
 import Buttons from './pages/Buttons.vue';
 import MessageDemo from './pages/MessageDemo.vue';
 import ChuckNorris from './pages/ChuckNorris.vue';
+import RickAndMorty from './pages/RickAndMorty.vue'; // <-- 1. Impordi leht
  
 const routes = [
   { path: '/', component: ToDo },
@@ -16,6 +17,7 @@ const routes = [
   { path: '/messages', component: MessageDemo },
   { path: '/buttons', component: Buttons },
   { path: '/Chuck', component: ChuckNorris, name: 'ChuckNorris' },
+  { path: '/rickandmorty', component: RickAndMorty, name: 'RickAndMorty' }, // <-- 2. Lisa ruut
 ];
  
 const router = createRouter({
