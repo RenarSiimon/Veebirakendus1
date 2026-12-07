@@ -11,7 +11,6 @@ defineProps(['items', 'title']);
                     {{ item.text }}
                 </span>
                 
-                <!-- Olulisuse silt värvidega -->
                 <span class="tag mr-3" :class="{
                     'is-danger': item.priority === 3,
                     'is-warning': item.priority === 2,

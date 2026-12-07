@@ -3,7 +3,7 @@ import { computed, ref } from 'vue';
 import ItemList from '../components/ItemList.vue';
 
 let message = ref('');
-let newItemPriority = ref('2'); // Vaikeväärtus: Keskmine
+let newItemPriority = ref('2');
 let i = 1;
 
 let items = ref([
@@ -26,10 +26,8 @@ function add(){
   newItemPriority.value = '2';
 }
 
-// Sorteerimisfunktsioon: kõige olulisem (suurem number) ees
 const sortByPriority = (a, b) => b.priority - a.priority;
 
-// Sorteerime massiivi koopiat computed omaduste sees
 let allItems = computed(() => [...items.value].sort(sortByPriority));
 let doneItems = computed(() => [...items.value].filter(item => item.isDone).sort(sortByPriority));
 let toDoItems = computed(() => [...items.value].filter(item => !item.isDone).sort(sortByPriority));
@@ -37,7 +35,6 @@ let toDoItems = computed(() => [...items.value].filter(item => !item.isDone).sor
 
 <template>
     <div class="container content mt-2">
-        <!-- Sisestusväli ja olulisuse valik -->
         <div class="field has-addons">
             <div class="control is-expanded">
                 <input @keydown.enter="add" v-model="message" class="input" type="text" placeholder="Add item">
@@ -58,7 +55,6 @@ let toDoItems = computed(() => [...items.value].filter(item => !item.isDone).sor
             </div>
         </div>
         
-        <!-- Nimekirjad -->
         <ItemList :items="allItems" title="All items"></ItemList>
         <ItemList :items="doneItems" title="Done items"></ItemList>
         <ItemList :items="toDoItems" title="ToDo items"></ItemList>

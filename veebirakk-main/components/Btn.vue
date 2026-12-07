@@ -10,7 +10,6 @@ const props = defineProps({
         type: String,
         default: '',
         validator(value, props) {
-            // The value must match one of these strings
             return [
                 'success',
                 'warning',
@@ -28,7 +27,6 @@ const props = defineProps({
     size: {
         type: String,
         validator(value, props) {
-            // The value must match one of these strings
             return [
                 'small',
                 'medium',
@@ -44,7 +42,6 @@ const props = defineProps({
     state: {
         type: String,
         validator(value, props) {
-            // The value must match one of these strings
             return [
                 'hover',
                 'active',

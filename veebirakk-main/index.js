@@ -9,6 +9,8 @@ import Modals from './pages/Modals.vue';
 import Buttons from './pages/Buttons.vue';
 import MessageDemo from './pages/MessageDemo.vue';
 import ChuckNorris from './pages/ChuckNorris.vue';
+import RickAndMorty from './pages/RickAndMorty.vue';
+import Fixer from './pages/Fixer.vue';
  
 const routes = [
   { path: '/', component: ToDo },
@@ -16,6 +18,8 @@ const routes = [
   { path: '/messages', component: MessageDemo },
   { path: '/buttons', component: Buttons },
   { path: '/Chuck', component: ChuckNorris, name: 'ChuckNorris' },
+  { path: '/rickandmorty', component: RickAndMorty, name: 'RickAndMorty' },
+  { path: '/fixer', component: Fixer, name: 'Fixer' },
 ];
  
 const router = createRouter({
